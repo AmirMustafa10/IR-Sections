@@ -1,0 +1,1 @@
+Search engines help people find useful information on the web. A web crawler visits pages and collects information.

@@ -1,0 +1,1 @@
+A web crawler visits web pages, follows links, and collects text. Search systems use crawled information.

@@ -1,0 +1,74 @@
+[
+    {
+        "title": "Computer science",
+        "url": "https://en.wikipedia.org/wiki/Computer_science",
+        "filename": "001_computer_science.txt",
+        "characters": 29925
+    },
+    {
+        "title": "Artificial intelligence",
+        "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+        "filename": "002_artificial_intelligence.txt",
+        "characters": 87135
+    },
+    {
+        "title": "Machine learning",
+        "url": "https://en.wikipedia.org/wiki/Machine_learning",
+        "filename": "003_machine_learning.txt",
+        "characters": 59352
+    },
+    {
+        "title": "Natural language processing",
+        "url": "https://en.wikipedia.org/wiki/Natural_language_processing",
+        "filename": "004_natural_language_processing.txt",
+        "characters": 29978
+    },
+    {
+        "title": "Information retrieval",
+        "url": "https://en.wikipedia.org/wiki/Information_retrieval",
+        "filename": "005_information_retrieval.txt",
+        "characters": 24208
+    },
+    {
+        "title": "Search engine",
+        "url": "https://en.wikipedia.org/wiki/Search_engine",
+        "filename": "006_search_engine.txt",
+        "characters": 37340
+    },
+    {
+        "title": "Web crawler",
+        "url": "https://en.wikipedia.org/wiki/Web_crawler",
+        "filename": "007_web_crawler.txt",
+        "characters": 30797
+    },
+    {
+        "title": "Python (programming language)",
+        "url": "https://en.wikipedia.org/wiki/Python_(programming_language)",
+        "filename": "008_python_programming_language.txt",
+        "characters": 39952
+    },
+    {
+        "title": "2D computer graphics",
+        "url": "https://en.wikipedia.org/wiki/2D_computer_graphics",
+        "filename": "009_2d_computer_graphics.txt",
+        "characters": 14993
+    },
+    {
+        "title": "ACM Computing Classification System",
+        "url": "https://en.wikipedia.org/wiki/ACM_Computing_Classification_System",
+        "filename": "010_acm_computing_classification_system.txt",
+        "characters": 2712
+    },
+    {
+        "title": "Abacus",
+        "url": "https://en.wikipedia.org/wiki/Abacus",
+        "filename": "011_abacus.txt",
+        "characters": 24089
+    },
+    {
+        "title": "Abstraction (computer science)",
+        "url": "https://en.wikipedia.org/wiki/Abstraction_(computer_science)",
+        "filename": "012_abstraction_computer_science.txt",
+        "characters": 21362
+    }
+]
