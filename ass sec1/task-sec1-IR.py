@@ -13,21 +13,28 @@ def setup_nltk_resources() -> None:
 
 def clean_line_tokens(raw_tokens, stop_words):
     """
-    Tokenize a single text line and filter out stopwords and punctuation.
-
-    line: Input line of text.
-    stop_words: set of lowercase stopwords.
+    filter a single text line out stopwords and punctuation.
+    Args:
+        raw_tokens: set of tokens.
+        stop_words: set of lowercase stopwords.
 
     Returns => list: Filtered list of alphanumeric tokens.
     """
     # Keep only alphanumeric () tokens that are not in the stop words set
-    filtered_tokens = [
-        token
-        for token in raw_tokens
-        if token.isalnum() and token.lower() not in stop_words
-    ]
+    filtered_tokens = [token for token in raw_tokens if token.lower() not in stop_words]
 
     return filtered_tokens
+
+
+def tokenize_line(line):
+    """
+    Args:
+        line: Input line of text.
+
+    Returns => list: list of alphanumeric tokens.
+    """
+
+    return [w for w in word_tokenize(line) if w.isalnum()]
 
 
 def process_document(input_doc, output_doc):
@@ -45,6 +52,7 @@ def process_document(input_doc, output_doc):
             - after_count (int): Number of words after processing.
             - reduction_percentage (float): Percentage reduction in word count.
     """
+
     if not input_doc.exists():
         raise FileNotFoundError(f"Source file not found: {input_doc}")
 
@@ -59,7 +67,7 @@ def process_document(input_doc, output_doc):
     with input_doc.open(mode="r", encoding="utf-8") as infile:
         for line in infile:
             # Count raw alphanumeric words before stopword removal for stats
-            raw_words = [w for w in word_tokenize(line) if w.isalnum()]
+            raw_words = tokenize_line(line)
             total_before += len(raw_words)
 
             # Filter out stopwords
@@ -92,7 +100,7 @@ def process_document(input_doc, output_doc):
 
 
 if __name__ == "__main__":
-    # setup_nltk_resources()
+    # setup_nltk_resources() # only at the first time
 
     # Define file paths for input and output documents
     source_doc = Path("tech_doc.txt")

@@ -26,7 +26,7 @@ def get_soup(url):
 
 
 # 2. Collect unique article links
-def collect_article_links(soup):
+def filter_article_links(soup):
 
     article_links = []
     seen = set()
@@ -96,8 +96,8 @@ def main():
         print(f"Homepage Request Error: {e}")
         return
 
-    # Collect links
-    article_urls = collect_article_links(homepage_soup)
+    # Collect links wit filter
+    article_urls = filter_article_links(homepage_soup)
 
     print(f"Unique articles found: {len(article_urls)}")
 
